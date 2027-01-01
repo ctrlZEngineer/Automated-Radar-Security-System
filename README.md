@@ -98,7 +98,6 @@ automated-radar-security-system/
 ├── docs/
 │   ├── Applied Physics Project Report.docx
 │   └── Radar Security System.pptx
-├── .gitignore
 └── README.md
 ```
 
